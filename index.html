@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="Phinehas AI Trader educational paper-trading simulator">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Phinehas AI Trader</title>
+</head>
+<body>
+<header class="bar"><div><div class="logo">PHINEHAS <b>AI TRADER</b></div><small>EDUCATIONAL PAPER-TRADING LAB</small></div><span class="mode"><i></i> SIMULATION ONLY</span></header>
+<main>
+<section class="hero"><div><div class="label">VIRTUAL ACCOUNT EQUITY</div><h1 id="equity">₦5,000.00</h1><div class="sub">Starting virtual balance · Never real money</div></div><div class="coin">₦</div></section>
+<section class="grid3">
+<div class="tile"><span>Available balance</span><b id="balance">₦5,000.00</b></div>
+<div class="tile"><span>Open positions</span><b id="openCount">0</b></div>
+<div class="tile"><span>Today's simulated P/L</span><b id="dailyPnl">₦0.00</b></div>
+</section>
+<section class="card">
+<div class="heading"><div><div class="label">MARKET WATCH</div><h2>Reference rates</h2></div><button class="outline" id="refresh">Refresh data</button></div>
+<div class="notice">Daily reference rates from the European Central Bank via Frankfurter API — not live broker quotes or intraday prices.</div>
+<div id="markets" class="markets"><div class="muted">Loading reference rates…</div></div>
+<div class="footnote" id="dataStatus">Connecting to data source…</div>
+</section>
+<section class="card">
+<div class="heading"><div><div class="label">ANALYSIS ENGINE</div><h2>Educational market analysis</h2></div><span class="badge" id="engineBadge">READY</span></div>
+<p class="muted">A transparent rules-based learning engine compares short and long moving averages and recent momentum. It is not a predictive AI model.</p>
+<div class="analysisGrid"><div><span>Selected pair</span><b id="analysisPair">EUR/USD</b></div><div><span>Trend</span><b id="trend">Collecting data</b></div><div><span>Momentum</span><b id="momentum">—</b></div><div><span>Learning signal</span><b id="signal">WAIT</b></div></div>
+<p id="explanation" class="explain">The engine needs enough observations before explaining a trend.</p>
+<select id="pairSelect" aria-label="Choose currency pair"><option>EUR/USD</option><option>GBP/USD</option><option>USD/JPY</option></select>
+</section>
+<section class="card">
+<div class="heading"><div><div class="label">AUTOMATED PAPER MODE</div><h2>Simulation controls</h2></div><span class="badge safe">REAL ORDERS OFF</span></div>
+<div class="toggleRow"><div><b>Automatic simulated decisions</b><small>Only opens/closes virtual positions in this browser.</small></div><label class="switch"><input id="autoMode" type="checkbox"><span></span></label></div>
+<div class="riskGrid">
+<div><span>Risk per position</span><b>1% max</b></div><div><span>Daily loss stop</span><b>3%</b></div><div><span>Maximum open positions</span><b>2</b></div>
+</div>
+<div class="notice warning">This is an educational simulator. Automated decisions are fictional, may be wrong, and must not be copied into real-money trading.</div>
+<button class="primary full" id="analyzeBtn">Run analysis now</button>
+</section>
+<section class="card">
+<div class="heading"><div><div class="label">VIRTUAL PORTFOLIO</div><h2>Open positions</h2></div></div>
+<div id="positions" class="empty">No open simulated positions.</div>
+</section>
+<section class="card">
+<div class="heading"><div><div class="label">ACTIVITY LOG</div><h2>Decision journal</h2></div><button class="outline" id="clearLog">Clear</button></div>
+<div id="journal" class="journal"><div class="muted">No activity yet.</div></div>
+</section>
+<button class="reset" id="reset">Reset practice account</button>
+</main>
+<footer>Phinehas AI Trader v2 · Learning simulator · No broker connection · No real trades</footer>
+<script src="app.js"></script>
+</body></html>

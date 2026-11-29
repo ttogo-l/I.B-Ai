@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: dashboard contains paper-only disclosure
+ok 1 - dashboard contains paper-only disclosure
+  ---
+  duration_ms: 0.768217
+  type: 'test'
+  ...
+# Subtest: dashboard warns there is no live order connection
+ok 2 - dashboard warns there is no live order connection
+  ---
+  duration_ms: 0.148795
+  type: 'test'
+  ...
+# Subtest: engine enforces a maximum of two open positions
+ok 3 - engine enforces a maximum of two open positions
+  ---
+  duration_ms: 0.092319
+  type: 'test'
+  ...
+# Subtest: engine limits planned risk to one percent
+ok 4 - engine limits planned risk to one percent
+  ---
+  duration_ms: 0.083366
+  type: 'test'
+  ...
+# Subtest: engine has a daily loss stop
+ok 5 - engine has a daily loss stop
+  ---
+  duration_ms: 0.133712
+  type: 'test'
+  ...
+# Subtest: automatic mode only calls the paper-position function
+ok 6 - automatic mode only calls the paper-position function
+  ---
+  duration_ms: 0.693275
+  type: 'test'
+  ...
+# Subtest: daily reference rates use Frankfurter ECB endpoint
+ok 7 - daily reference rates use Frankfurter ECB endpoint
+  ---
+  duration_ms: 0.778353
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 73.315097
